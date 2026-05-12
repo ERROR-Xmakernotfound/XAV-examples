@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link href="https://cdn.jsdelivr.net/npm/prismjs/themes/prism.css" rel="stylesheet"/>
+</head>
+
+<body>
+
+<pre><code class="language-xavpp">
+func main() {
+	print("hello");
+};
+</code></pre>
+
+<script src="https://cdn.jsdelivr.net/npm/prismjs/prism.js"></script>
+<script>
+Prism.languages.xavpp = {
+	comment: /\/\/.*/,
+	string: /"(?:\\.|[^"\\])*"/,
+	boolean: /\b(?:true|false)\b/,
+	number: /\b\d+\b/,
+	keyword: /\b(?:if|elif|else|while|func|return|break|continue|var|gvar|link|upload|clone|loop)\b/,
+	operator: /==|!=|<=|>=|&&|\|\||[+\-*\/=<>]/,
+	function: /\b[a-zA-Z_][a-zA-Z0-9_]*(?=\()/,
+};
+</script>
+
+</body>
+</html>
